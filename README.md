@@ -9,3 +9,4 @@
 3: [Constants](./constants/constants.go)  
 4: [Type Conversion](./type_conversion/type_conversion.go)  
 5: [String Formatting](./string_formatting/string_formatting.go)
+6: [Conditionals](./conditionals/conditionals.go)
