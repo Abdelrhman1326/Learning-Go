@@ -12,7 +12,6 @@ import "fmt"
    func FUNC_NAME(PARAM1, PARAM2 DATA_TYPE, PARAM3 OTHER_TYPE) RETURN_TYPE {
        // function body
    }
-
 */
 
 func concat(s1 string, s2 string) string {
