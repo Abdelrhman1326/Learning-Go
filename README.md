@@ -1,6 +1,8 @@
-### Learning Go
+# Learning Go
 
-#### Topics
+![](./assets/Teal%20Go%20Gopher%20Ladder%20Banner.png)
+
+### Topics
 
 1: [Hello World](./hello_world/hello_world.go)  
 2: [Variables](./variables/variables.go)  
