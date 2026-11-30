@@ -1,0 +1,11 @@
+# Compiled binaries
+*.test
+*.out
+__debug_bin*
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
