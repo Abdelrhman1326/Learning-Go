@@ -10,4 +10,8 @@
 4: [Type Conversion](./type_conversion/type_conversion.go)  
 5: [String Formatting](./string_formatting/string_formatting.go)  
 6: [Conditionals](./conditionals/conditionals.go)  
-7: [Functions](./functions/functions.go)
+7: [Functions](./functions/functions.go)  
+8: [Structs](./structs/structs.go)
+
+### Appendices
+A: [gore](./gore/gore.md)
