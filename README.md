@@ -12,6 +12,7 @@
 6: [Conditionals](./conditionals/conditionals.go)  
 7: [Functions](./functions/functions.go)  
 8: [Structs](./structs/structs.go)
+9: [Interfaces](./interfaces/interfaces.go)
 
 ### Appendices
 A: [gore](./gore/gore.md)
