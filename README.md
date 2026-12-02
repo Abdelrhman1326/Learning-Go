@@ -11,7 +11,7 @@
 5: [String Formatting](./string_formatting/string_formatting.go)  
 6: [Conditionals](./conditionals/conditionals.go)  
 7: [Functions](./functions/functions.go)  
-8: [Structs](./structs/structs.go)
+8: [Structs](./structs/structs.go)  
 9: [Interfaces](./interfaces/interfaces.go)
 
 ### Appendices
