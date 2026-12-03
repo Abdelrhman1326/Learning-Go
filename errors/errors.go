@@ -42,6 +42,10 @@ func main() {
 		fmt.Println()
 	}
 
+	// the new error: we can make an error object with a custom message using the errors package
+	custom_error := errors.New("This is a custom error")
+	fmt.Println(custom_error) // prints: This is a custom error
+
 	// explanation for the following code is under the main
 	username, e := findUser()
 	if e != nil {
