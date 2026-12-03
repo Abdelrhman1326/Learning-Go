@@ -12,7 +12,7 @@
 6: [Conditionals](./conditionals/conditionals.go)  
 7: [Functions](./functions/functions.go)  
 8: [Structs](./structs/structs.go)  
-9: [Interfaces](./interfaces/interfaces.go)
+9: [Interfaces](./interfaces/interfaces.go)  
 10: [Errors](./errors/errors.go)
 
 ### Appendices
