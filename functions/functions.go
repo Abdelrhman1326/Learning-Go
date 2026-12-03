@@ -45,6 +45,8 @@ func getFullName() (string, string) {
 
 // we can initialize the names of the return values at the function declaration
 func getCoords() (x, y int) {
+	x = 0
+	y = 5
 	return // automatically returns x and y
 }
 
