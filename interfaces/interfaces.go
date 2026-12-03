@@ -62,6 +62,17 @@ func Describe(s shape) {
 	)
 }
 
+// it would be better to name the function parameters in the interfaces
+// the functionality is identical, but it would read much better
+type Copyable interface {
+	clone() (copy Copyable)
+}
+
+// implement the interface for circle
+func (c circle) clone() circle {
+	return circle{radius: c.radius}
+}
+
 // Optional: Java-style compile-time check. If rect or circle ever stops
 // satisfying shape, the error shows up here instead of at the place
 // where they're used as a shape.
@@ -75,4 +86,10 @@ func main() {
 	Describe(r)
 	println()
 	Describe(c)
+
+	println()
+	// circle is not only a shape, it's Copyable too, we can call clone on a circle object
+	c_clone := c.clone()
+	c_clone.radius *= 2
+	Describe(c_clone)
 }
