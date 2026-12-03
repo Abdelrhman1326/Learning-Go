@@ -93,4 +93,40 @@ func main() {
 	c_clone := c.clone()
 	c_clone.radius *= 2
 	Describe(c_clone)
+	println()
+
+	// type assertion; we can cast interface instances to their types with assertion
+	var s shape = circle{radius: 1}
+	c_shape, ok := s.(circle)
+
+	if ok == true {
+		Describe(c_shape)
+		c_shape.radius *= 2
+		Describe(c_shape)
+	}
+
+	/*
+		we can also do an initial statement condition
+		if c_shape, ok := s.(circle); ok {
+			Describe(c_shape)
+			c_shape.radius *= 2
+			Describe(c_shape)
+		} else {
+			Println("The casted shape was not a circle!")
+		}
+	*/
+
+	// Note: mutating c_shape doesn't mutate the original s shape, as c_shape is only a copy
+	// to mutate the original instance:
+	c_instance := circle{radius: 5}
+	var s_pointer shape = &c_instance // pointer to circe
+
+	// check wither s_pointer is pointer to a circle while casting it (assertion)
+	if c_pointer, ok := s_pointer.(*circle); ok {
+		// now we can modify the original value through the pointer
+		(*c_pointer).radius *= 2
+
+		// we can also do it without dereferencing, Go auto-dereferences struct pointers
+		c_pointer.radius *= 2
+	}
 }
