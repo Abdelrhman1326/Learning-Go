@@ -69,8 +69,9 @@ type Copyable interface {
 }
 
 // implement the interface for circle
-func (c circle) clone() circle {
-	return circle{radius: c.radius}
+func (c circle) clone() (c_clone circle) {
+	c_clone = circle{radius: c.radius}
+	return // naked return will work here due to return var naming
 }
 
 // Optional: Java-style compile-time check. If rect or circle ever stops
