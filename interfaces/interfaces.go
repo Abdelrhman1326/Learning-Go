@@ -105,6 +105,8 @@ func main() {
 		Describe(c_shape)
 	}
 
+	println()
+
 	/*
 		we can also do an initial statement condition
 		if c_shape, ok := s.(circle); ok {
@@ -125,8 +127,17 @@ func main() {
 	if c_pointer, ok := s_pointer.(*circle); ok {
 		// now we can modify the original value through the pointer
 		(*c_pointer).radius *= 2
-
 		// we can also do it without dereferencing, Go auto-dereferences struct pointers
 		c_pointer.radius *= 2
+	}
+
+	// if we want to make multiple assertions; the better way may be to do a switch assertion
+	switch v := s.(type) {
+	case circle:
+		fmt.Printf("A circle of radius = %v\n", v.radius)
+	case rect:
+		fmt.Printf("A rectangle of width = %v and height = %v\n", v.width, v.height)
+	default:
+		fmt.Println("Not a known shape")
 	}
 }
