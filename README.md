@@ -14,7 +14,8 @@
 8. [Structs](./structs/structs.go)  
 9. [Interfaces](./interfaces/interfaces.go)  
 10. [Errors](./errors/errors.go)  
-11. [Loops](./loops/loops.go)
+11. [Loops](./loops/loops.go)  
+12. [Arrays](./arrays/arrays.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
