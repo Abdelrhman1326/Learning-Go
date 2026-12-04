@@ -16,5 +16,5 @@
 10: [Errors](./errors/errors.go)
 
 ### Appendices
-A: [Type inference](./Type%20inference/Type%20inference.md)
+A: [Type inference](./Type%20inference/Type%20inference.md)  
 B: [gore](./gore/gore.md)
