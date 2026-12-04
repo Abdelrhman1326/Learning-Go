@@ -1,6 +1,9 @@
 package main
 
-import "fmt"
+import (
+	"errors"
+	"fmt"
+)
 
 func main() {
 	// in go we determine the array size first then it's type
@@ -20,6 +23,36 @@ func main() {
 		fmt.Printf("%d ", primes_from_function[i])
 	}
 	fmt.Println()
+
+	// Slices
+	// slices are dynamically sized views that can show a slice of an array
+}
+
+const (
+	PlanPro  = "pro"
+	PlanFree = "free"
+)
+
+func getAllowedPrimes(plan string) (primesWindow []int, message string, err error) {
+	allPrimes := getPrimes()
+	if plan == PlanPro {
+		primesWindow = allPrimes[:]
+		message = "we returned all available primes"
+		err = nil
+		return
+	}
+
+	if plan == PlanFree {
+		primesWindow = allPrimes[0:2]
+		message = "pay to get access to more primes"
+		err = nil
+		return
+	}
+
+	primesWindow = nil
+	message = ""
+	err = errors.New("unsupported plan")
+	return
 }
 
 func getPrimes() (primes [6]int) {
