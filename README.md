@@ -4,17 +4,17 @@
 
 ### Topics
 
-1: [Hello World](./hello_world/hello_world.go)  
-2: [Variables](./variables/variables.go)  
-3: [Constants](./constants/constants.go)  
-4: [Type Conversion](./type_conversion/type_conversion.go)  
-5: [String Formatting](./string_formatting/string_formatting.go)  
-6: [Conditionals](./conditionals/conditionals.go)  
-7: [Functions](./functions/functions.go)  
-8: [Structs](./structs/structs.go)  
-9: [Interfaces](./interfaces/interfaces.go)  
-10: [Errors](./errors/errors.go)  
-11: [Loops](./loops/loops.go)
+1. [Hello World](./hello_world/hello_world.go)  
+2. [Variables](./variables/variables.go)  
+3. [Constants](./constants/constants.go)  
+4. [Type Conversion](./type_conversion/type_conversion.go)  
+5. [String Formatting](./string_formatting/string_formatting.go)  
+6. [Conditionals](./conditionals/conditionals.go)  
+7. [Functions](./functions/functions.go)  
+8. [Structs](./structs/structs.go)  
+9. [Interfaces](./interfaces/interfaces.go)  
+10. [Errors](./errors/errors.go)  
+11. [Loops](./loops/loops.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
