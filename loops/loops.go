@@ -53,4 +53,6 @@ func main() {
 			break
 		}
 	}
+
+	// we can use the continue and break keywords in Go loops
 }
