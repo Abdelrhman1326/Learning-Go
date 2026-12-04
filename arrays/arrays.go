@@ -26,6 +26,13 @@ func main() {
 
 	// Slices
 	// slices are dynamically sized views that can show a slice of an array
+	// the first number is inclusive while the second is exclusive
+	fmt.Print("Primes sub-array: ")
+	primes_window := primes[0:3] // the included indices are 0 1 2
+	for i := 0; i < len(primes_window); i++ {
+		fmt.Printf("%d ", primes_window[i])
+	}
+	fmt.Println()
 }
 
 const (
