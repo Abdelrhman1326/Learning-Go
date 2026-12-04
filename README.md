@@ -13,7 +13,8 @@
 7: [Functions](./functions/functions.go)  
 8: [Structs](./structs/structs.go)  
 9: [Interfaces](./interfaces/interfaces.go)  
-10: [Errors](./errors/errors.go)
+10: [Errors](./errors/errors.go)  
+11: [Loops](./loops/loops.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
