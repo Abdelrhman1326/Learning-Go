@@ -16,7 +16,8 @@
 10. [Errors](./errors/errors.go)  
 11. [Loops](./loops/loops.go)  
 12. [Arrays](./arrays/arrays.go)  
-13. [Slices](./Slices/Slices.go)
+13. [Slices](./Slices/Slices.go)  
+14. [Slices of Slices](./Slices/SlicesOfSlices.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
