@@ -18,7 +18,8 @@
 12. [Arrays](./arrays/arrays.go)  
 13. [Slices](./Slices/Slices.go)  
 14. [Slices of Slices](./Slices/SlicesOfSlices.go)  
-15. [Maps](./maps/maps.go)
+15. [Maps](./maps/maps.go)  
+16. [Taking User Input](./user%20input/user%20input.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
