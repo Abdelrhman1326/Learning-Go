@@ -22,7 +22,7 @@ func main() {
 	// they are labels to tell Unmarshal what key does the json line uses for a specific field
 	// the json part: `json:""` is used to tell go: you will use this label when using the json package
 
-	// now we can use json.Unmarshal to convert jsonLine to an object of DownloadProgress struct
+	// Step 3: now we can use json.Unmarshal to convert jsonLine to an object of DownloadProgress struct
 	var obj DownloadProgress
 
 	if err := json.Unmarshal([]byte(jsonLine), &obj); err != nil {
