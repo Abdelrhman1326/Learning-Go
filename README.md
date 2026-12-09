@@ -19,7 +19,9 @@
 13. [Slices](./Slices/Slices.go)  
 14. [Slices of Slices](./Slices/SlicesOfSlices.go)  
 15. [Maps](./maps/maps.go)  
-16. [Taking User Input](./user%20input/user%20input.go)
+16. [Basic User Input](./user%20input/user%20input.go)  
+17. [First-Class Functions and Higher-Order Functions]()
+
 
 ### Advanced Topics
 - [JSON decoding (unmarshalling)](./JSON%20decoding/unmarshalling.go)
