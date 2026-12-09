@@ -2,7 +2,7 @@
 
 ![](./assets/Teal%20Go%20Gopher%20Ladder%20Banner.png)
 
-### Topics
+### Syntax and Basic Concepts
 
 1. [Hello World](./hello_world/hello_world.go)  
 2. [Variables](./variables/variables.go)  
@@ -20,6 +20,9 @@
 14. [Slices of Slices](./Slices/SlicesOfSlices.go)  
 15. [Maps](./maps/maps.go)  
 16. [Taking User Input](./user%20input/user%20input.go)
+
+### Advanced Topics
+
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
