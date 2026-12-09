@@ -22,7 +22,7 @@
 16. [Taking User Input](./user%20input/user%20input.go)
 
 ### Advanced Topics
-
+- [JSON decoding (unmarshalling)](./JSON%20decoding/unmarshalling.go)
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
