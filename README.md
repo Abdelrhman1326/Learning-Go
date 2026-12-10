@@ -23,7 +23,8 @@
 17. [First-Class Functions and Higher-Order Functions](./First-Class%20Functions%20and%20Higher-Order%20Function/higher_order_functions.go)  
 18. [Currying](./currying/currying.go)  
 19. [Defer](./defer/defer.go)  
-20. [Closures](./closures/closures.go)
+20. [Closures](./closures/closures.go)  
+21. [Anonymous Functions](./anonymous_functions/anonymous_functions.go)
 
 ### Advanced Topics
 - [JSON decoding (unmarshalling)](./JSON%20decoding/unmarshalling.go)
