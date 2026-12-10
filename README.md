@@ -2,7 +2,7 @@
 
 ![](./assets/Teal%20Go%20Gopher%20Ladder%20Banner.png)
 
-### Syntax and Basic Concepts
+### Syntax and Main Topics
 
 1. [Hello World](./hello_world/hello_world.go)  
 2. [Variables](./variables/variables.go)  
