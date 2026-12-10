@@ -32,4 +32,5 @@
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
 B: [gore](./gore/gore.md)  
-C: [GoDS (Go Data Structures)]()
+C: [GoDS (Go Data Structures)](https://github.com/emirpasic/gods?tab=readme-ov-file)  
+D: [Bubble Tea](https://github.com/charmbracelet/bubbletea/blob/main/tutorials/basics/README.md)  
