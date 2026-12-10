@@ -31,4 +31,5 @@
 
 ### Appendices
 A: [Type inference](./Type%20inference/Type%20inference.md)  
-B: [gore](./gore/gore.md)
+B: [gore](./gore/gore.md)  
+C: [GoDS (Go Data Structures)]()
