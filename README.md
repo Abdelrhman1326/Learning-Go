@@ -24,7 +24,8 @@
 18. [Currying](./currying/currying.go)  
 19. [Defer](./defer/defer.go)  
 20. [Closures](./closures/closures.go)  
-21. [Anonymous Functions](./anonymous_functions/anonymous_functions.go)
+21. [Anonymous Functions](./anonymous_functions/anonymous_functions.go)  
+22. [Pointers](./pointers/pointers.go)  
 
 ### Advanced Topics
 - [JSON decoding (unmarshalling)](./JSON%20decoding/unmarshalling.go)
